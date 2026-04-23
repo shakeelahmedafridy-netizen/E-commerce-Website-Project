@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — LUXE</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- CUSTOM CURSOR -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg fixed-top luxe-nav">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand luxe-brand" href="index.html">LUXE</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <i class="fa fa-bars luxe-toggler-icon"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto gap-4">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Collection</a></li>
+          <li class="nav-item"><a class="nav-link" href="product-detail.html">New Arrivals</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+          <!-- Theme Toggle -->
+          <button class="theme-toggle-btn" id="theme-toggle" title="Toggle Light/Dark Mode">
+            <div class="toggle-thumb">
+              <i class="fa fa-moon"></i>
+            </div>
+          </button>
+
+          <a href="#" class="nav-icon"><i class="fa fa-search"></i></a>
+          <a href="#" class="nav-icon"><i class="fa fa-heart"></i></a>
+          <a href="cart.html" class="nav-icon cart-icon">
+            <i class="fa fa-shopping-bag"></i>
+            <span class="cart-badge">3</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <p class="section-eyebrow">We're Here</p>
+    <h1>Get in Touch</h1>
+    <p>We respond within 24 hours, always</p>
+  </section>
+
+  <!-- CONTACT CONTENT -->
+  <section class="py-5" style="background:var(--dark);">
+    <div class="container">
+      <ul class="luxe-breadcrumb mb-5">
+        <li><a href="index.html">Home</a></li>
+        <li class="active">Contact</li>
+      </ul>
+
+      <div class="row g-5">
+
+        <!-- FORM -->
+        <div class="col-lg-7">
+          <div class="contact-form-wrap">
+            <div class="mb-4">
+              <p class="section-eyebrow">Send a Message</p>
+              <h2 class="section-title" style="font-size:2.2rem;">How can we<br/><em>help you?</em></h2>
+            </div>
+
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="luxe-form-group">
+                  <label class="luxe-label">First Name *</label>
+                  <input type="text" class="luxe-input" placeholder="Sara"/>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="luxe-form-group">
+                  <label class="luxe-label">Last Name *</label>
+                  <input type="text" class="luxe-input" placeholder="Ahmed"/>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="luxe-form-group">
+                  <label class="luxe-label">Email Address *</label>
+                  <input type="email" class="luxe-input" placeholder="sara@email.com"/>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="luxe-form-group">
+                  <label class="luxe-label">Phone Number</label>
+                  <input type="tel" class="luxe-input" placeholder="+92 300 000 0000"/>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="luxe-form-group">
+                  <label class="luxe-label">Subject *</label>
+                  <select class="luxe-select">
+                    <option value="">Select a topic...</option>
+                    <option>Order Enquiry</option>
+                    <option>Returns & Exchanges</option>
+                    <option>Product Question</option>
+                    <option>Wholesale Enquiry</option>
+                    <option>Press & Media</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="luxe-form-group">
+                  <label class="luxe-label">Order Number (if applicable)</label>
+                  <input type="text" class="luxe-input" placeholder="LX-2025-XXXXXX"/>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="luxe-form-group">
+                  <label class="luxe-label">Your Message *</label>
+                  <textarea class="luxe-textarea" placeholder="Describe your enquiry in detail..."></textarea>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <input type="checkbox" id="newsletter-opt" style="accent-color:var(--gold); width:14px; height:14px;"/>
+                  <label for="newsletter-opt" style="font-size:0.72rem; color:var(--text-muted); cursor:pointer; letter-spacing:0.08em;">
+                    Subscribe to our newsletter for exclusive offers
+                  </label>
+                </div>
+              </div>
+              <div class="col-12">
+                <button class="btn-luxe-primary">
+                  Send Message <i class="fa fa-paper-plane ms-2"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIDEBAR INFO -->
+        <div class="col-lg-5">
+
+          <!-- Info Cards -->
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="fa fa-location-dot"></i></div>
+            <h6>Our Boutique</h6>
+            <p>14 Fashion Avenue, DHA Phase 5<br/>Peshawar, Khyber Pakhtunkhwa<br/>Pakistan — 25000</p>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="fa fa-phone"></i></div>
+            <h6>Phone & WhatsApp</h6>
+            <p>+92 300 123 4567<br/>+92 91 123 4567<br/>Mon – Sat, 10:00 AM – 8:00 PM PKT</p>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="fa fa-envelope"></i></div>
+            <h6>Email</h6>
+            <p>hello@luxe.pk<br/>orders@luxe.pk<br/>press@luxe.pk</p>
+          </div>
+
+          <!-- Map Placeholder -->
+          <div class="map-placeholder">
+            <i class="fa fa-map-location-dot"></i>
+            <p>14 Fashion Avenue, DHA Phase 5, Peshawar</p>
+            <a href="#" style="font-size:0.68rem; color:var(--gold); letter-spacing:0.15em; text-decoration:none; border:1px solid rgba(201,169,110,0.3); padding:6px 16px;">
+              Get Directions
+            </a>
+          </div>
+
+          <!-- Hours -->
+          <div style="background:var(--dark-3); border:1px solid rgba(201,169,110,0.1); padding:1.75rem; margin-top:1.5rem;">
+            <h6 style="font-size:0.65rem; font-weight:700; letter-spacing:0.3em; text-transform:uppercase; color:var(--gold); margin-bottom:1rem;">Store Hours</h6>
+            <div style="display:grid; gap:0.6rem;">
+              <div style="display:flex; justify-content:space-between; font-size:0.78rem; padding-bottom:0.6rem; border-bottom:1px solid rgba(255,255,255,0.05);">
+                <span style="color:var(--text-muted);">Monday – Thursday</span>
+                <span style="color:var(--white);">10 AM – 8 PM</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; font-size:0.78rem; padding-bottom:0.6rem; border-bottom:1px solid rgba(255,255,255,0.05);">
+                <span style="color:var(--text-muted);">Friday</span>
+                <span style="color:var(--white);">2 PM – 9 PM</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; font-size:0.78rem; padding-bottom:0.6rem; border-bottom:1px solid rgba(255,255,255,0.05);">
+                <span style="color:var(--text-muted);">Saturday</span>
+                <span style="color:var(--white);">10 AM – 9 PM</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; font-size:0.78rem;">
+                <span style="color:var(--text-muted);">Sunday</span>
+                <span style="color:#e05c5c;">Closed</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social -->
+          <div class="mt-4 text-center">
+            <p style="font-size:0.65rem; color:var(--text-muted); letter-spacing:0.2em; text-transform:uppercase; margin-bottom:1rem;">Follow Our Journey</p>
+            <div class="footer-social justify-content-center">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-pinterest"></i></a>
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-tiktok"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- FAQ SECTION -->
+      <div class="mt-5 pt-4">
+        <div class="text-center mb-5">
+          <p class="section-eyebrow">Quick Answers</p>
+          <h2 class="section-title">Frequently Asked</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="luxe-accordion">
+              <div class="luxe-accordion-item">
+                <button class="luxe-accordion-btn" onclick="toggleAccordion(this)">
+                  What is your return policy? <i class="fa fa-plus"></i>
+                </button>
+                <div class="luxe-accordion-body open">
+                  We offer free returns within 30 days of delivery. Items must be unworn, unwashed, and in original packaging with tags attached. Simply initiate a return through your account or email us.
+                </div>
+              </div>
+              <div class="luxe-accordion-item">
+                <button class="luxe-accordion-btn" onclick="toggleAccordion(this)">
+                  How long does shipping take? <i class="fa fa-plus"></i>
+                </button>
+                <div class="luxe-accordion-body">
+                  Standard shipping within Pakistan takes 3–5 business days. Express shipping (1–2 days) is available at checkout for an additional fee. Orders above $200 qualify for free standard shipping.
+                </div>
+              </div>
+              <div class="luxe-accordion-item">
+                <button class="luxe-accordion-btn" onclick="toggleAccordion(this)">
+                  Are your products authentic? <i class="fa fa-plus"></i>
+                </button>
+                <div class="luxe-accordion-body">
+                  Every item at LUXE is 100% authentic and sourced directly from our brand partners. We provide a certificate of authenticity with all jewellery purchases over $150.
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="luxe-accordion">
+              <div class="luxe-accordion-item">
+                <button class="luxe-accordion-btn" onclick="toggleAccordion(this)">
+                  Do you offer gift wrapping? <i class="fa fa-plus"></i>
+                </button>
+                <div class="luxe-accordion-body open">
+                  Yes! We offer complimentary signature gift wrapping with a handwritten note for all orders. Simply select this option at checkout and add your personalised message.
+                </div>
+              </div>
+              <div class="luxe-accordion-item">
+                <button class="luxe-accordion-btn" onclick="toggleAccordion(this)">
+                  Can I modify or cancel my order? <i class="fa fa-plus"></i>
+                </button>
+                <div class="luxe-accordion-body">
+                  Orders can be modified or cancelled within 2 hours of placement. After that, the order is processed for shipping. Please contact us immediately at orders@luxe.pk.
+                </div>
+              </div>
+              <div class="luxe-accordion-item">
+                <button class="luxe-accordion-btn" onclick="toggleAccordion(this)">
+                  Do you ship internationally? <i class="fa fa-plus"></i>
+                </button>
+                <div class="luxe-accordion-body">
+                  Currently we ship across Pakistan only. International shipping to UAE, UK, and USA is launching in Q3 2025. Sign up to our newsletter to be notified.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="luxe-footer">
+    <div class="container">
+      <div class="row g-4 py-5">
+        <div class="col-lg-4">
+          <div class="footer-brand">LUXE</div>
+          <p class="footer-tagline">Where luxury meets <em>intention</em>.</p>
+          <div class="footer-social mt-3">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-6">
+          <h6 class="footer-heading">Shop</h6>
+          <ul class="footer-links">
+            <li><a href="products.html">New Arrivals</a></li>
+            <li><a href="products.html">Apparel</a></li>
+            <li><a href="products.html">Sale</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-6">
+          <h6 class="footer-heading">Help</h6>
+          <ul class="footer-links">
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="footer-heading">Visit Us</h6>
+          <p class="footer-address">14 Fashion Avenue, DHA Phase 5<br/>Peshawar, KPK, Pakistan</p>
+          <p class="footer-address">+92 300 123 4567<br/>hello@luxe.pk</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 LUXE. All rights reserved.</p>
+        <p>Privacy Policy · Terms of Service</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+  <script>
+    function toggleAccordion(btn) {
+      const body = btn.nextElementSibling;
+      const icon = btn.querySelector('i');
+      const parent = btn.closest('.luxe-accordion');
+      parent.querySelectorAll('.luxe-accordion-body').forEach(b => b.classList.remove('open'));
+      parent.querySelectorAll('.luxe-accordion-btn i').forEach(i => { i.className = 'fa fa-plus'; });
+      body.classList.add('open');
+      icon.className = 'fa fa-minus';
+    }
+  </script>
+</body>
+</html>

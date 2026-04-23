@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LUXE — Premium Fashion</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- CUSTOM CURSOR -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg fixed-top luxe-nav">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand luxe-brand" href="index.html">LUXE</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <i class="fa fa-bars luxe-toggler-icon"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto gap-4">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Collection</a></li>
+          <li class="nav-item"><a class="nav-link" href="product-detail.html">New Arrivals</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+          <!-- Theme Toggle -->
+          <button class="theme-toggle-btn" id="theme-toggle" title="Toggle Light/Dark Mode">
+            <div class="toggle-thumb">
+              <i class="fa fa-moon"></i>
+            </div>
+          </button>
+          
+          <a href="#" class="nav-icon"><i class="fa fa-search"></i></a>
+          <a href="#" class="nav-icon"><i class="fa fa-heart"></i></a>
+          <a href="cart.html" class="nav-icon cart-icon">
+            <i class="fa fa-shopping-bag"></i>
+            <span class="cart-badge">3</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-section">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Spring / Summer 2025</p>
+      <h1 class="hero-headline">Wear<br/><em>Your</em><br/>Story</h1>
+      <p class="hero-sub">Curated luxury for the discerning few.</p>
+      <div class="hero-actions">
+        <a href="products.html" class="btn-luxe-primary">Explore Collection</a>
+        <a href="product-detail.html" class="btn-luxe-ghost">New Arrivals</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-inner">
+      <span>Free Shipping Over $200</span><span class="dot">•</span>
+      <span>New Collection 2025</span><span class="dot">•</span>
+      <span>Sustainable Luxury</span><span class="dot">•</span>
+      <span>Exclusive Members Only</span><span class="dot">•</span>
+      <span>Free Shipping Over $200</span><span class="dot">•</span>
+      <span>New Collection 2025</span><span class="dot">•</span>
+      <span>Sustainable Luxury</span><span class="dot">•</span>
+      <span>Exclusive Members Only</span><span class="dot">•</span>
+    </div>
+  </div>
+
+  <!-- CATEGORIES -->
+  <section class="categories-section py-5">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <p class="section-eyebrow">Shop By</p>
+        <h2 class="section-title">Category</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <a href="products.html" class="category-card">
+            <div class="cat-img" style="background: linear-gradient(135deg,#1a1a2e,#16213e);">
+              <div class="cat-icon"><i class="fa fa-tshirt"></i></div>
+            </div>
+            <div class="cat-body">
+              <h5>Apparel</h5>
+              <span>128 Items</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="products.html" class="category-card">
+            <div class="cat-img" style="background: linear-gradient(135deg,#2d1b33,#4a2040);">
+              <div class="cat-icon"><i class="fa fa-gem"></i></div>
+            </div>
+            <div class="cat-body">
+              <h5>Accessories</h5>
+              <span>86 Items</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="products.html" class="category-card">
+            <div class="cat-img" style="background: linear-gradient(135deg,#0d2137,#1a3a5c);">
+              <div class="cat-icon"><i class="fa fa-shoe-prints"></i></div>
+            </div>
+            <div class="cat-body">
+              <h5>Footwear</h5>
+              <span>64 Items</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="featured-section py-5">
+    <div class="container">
+      <div class="section-header d-flex justify-content-between align-items-end mb-5">
+        <div>
+          <p class="section-eyebrow">Hand Picked</p>
+          <h2 class="section-title">Featured Pieces</h2>
+        </div>
+        <a href="products.html" class="view-all-link">View All <i class="fa fa-arrow-right ms-1"></i></a>
+      </div>
+      <div class="row g-4">
+        <!-- Product Cards -->
+        <div class="col-lg-3 col-md-6">
+          <a href="product-detail.html" class="product-card">
+            <div class="product-img-wrap">
+              <div class="product-img" style="background: linear-gradient(145deg,#2c2c3e,#1a1a2e);">
+                <i class="fa fa-tshirt product-icon"></i>
+              </div>
+              <div class="product-badge">New</div>
+              <div class="product-actions">
+                <button class="pact-btn"><i class="fa fa-heart"></i></button>
+                <button class="pact-btn"><i class="fa fa-eye"></i></button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">LUXE Originals</p>
+              <h6 class="product-name">Silk Evening Blouse</h6>
+              <div class="product-price">
+                <span class="price-now">$189</span>
+                <span class="price-old">$240</span>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <a href="product-detail.html" class="product-card">
+            <div class="product-img-wrap">
+              <div class="product-img" style="background: linear-gradient(145deg,#3d2c1a,#2a1f12);">
+                <i class="fa fa-shoe-prints product-icon"></i>
+              </div>
+              <div class="product-badge sale">Sale</div>
+              <div class="product-actions">
+                <button class="pact-btn"><i class="fa fa-heart"></i></button>
+                <button class="pact-btn"><i class="fa fa-eye"></i></button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Maison Edit</p>
+              <h6 class="product-name">Leather Oxford Loafer</h6>
+              <div class="product-price">
+                <span class="price-now">$320</span>
+                <span class="price-old">$420</span>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <a href="product-detail.html" class="product-card">
+            <div class="product-img-wrap">
+              <div class="product-img" style="background: linear-gradient(145deg,#1a2c2a,#112220);">
+                <i class="fa fa-gem product-icon"></i>
+              </div>
+              <div class="product-actions">
+                <button class="pact-btn"><i class="fa fa-heart"></i></button>
+                <button class="pact-btn"><i class="fa fa-eye"></i></button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Atelier Gold</p>
+              <h6 class="product-name">Pearl Drop Earrings</h6>
+              <div class="product-price">
+                <span class="price-now">$95</span>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <a href="product-detail.html" class="product-card">
+            <div class="product-img-wrap">
+              <div class="product-img" style="background: linear-gradient(145deg,#2c1a2e,#1e1224);">
+                <i class="fa fa-vest product-icon"></i>
+              </div>
+              <div class="product-badge">Hot</div>
+              <div class="product-actions">
+                <button class="pact-btn"><i class="fa fa-heart"></i></button>
+                <button class="pact-btn"><i class="fa fa-eye"></i></button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">LUXE Originals</p>
+              <h6 class="product-name">Wool Blazer Coat</h6>
+              <div class="product-price">
+                <span class="price-now">$445</span>
+                <span class="price-old">$580</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER -->
+  <section class="mid-banner py-5">
+    <div class="container">
+      <div class="mid-banner-inner">
+        <div class="mid-banner-text">
+          <p class="section-eyebrow" style="color:#c9a96e;">Exclusive Offer</p>
+          <h2>Up to <span>40% Off</span><br/>Summer Edit</h2>
+          <p>Limited time. Limited pieces. Unlimited style.</p>
+          <a href="products.html" class="btn-luxe-primary mt-3">Shop the Sale</a>
+        </div>
+        <div class="mid-banner-visual">
+          <div class="banner-circle">
+            <i class="fa fa-star"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section py-5">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <p class="section-eyebrow">What They Say</p>
+        <h2 class="section-title">Client Stories</h2>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"Absolutely impeccable quality. The silk blouse I ordered exceeded every expectation. LUXE has become my go-to for special occasions."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">SA</div>
+              <div>
+                <strong>Sara Ahmed</strong>
+                <span>Karachi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testi-card featured-testi">
+            <div class="testi-stars">★★★★★</div>
+            <p>"The leather loafers are worth every penny. Fast shipping, beautiful packaging, and the craftsmanship is unmatched at this price point."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">RK</div>
+              <div>
+                <strong>Raza Khan</strong>
+                <span>Lahore</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"I gifted the pearl earrings to my mother and she cried. The presentation box alone is worth mentioning — stunning attention to detail."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">NM</div>
+              <div>
+                <strong>Nadia Malik</strong>
+                <span>Islamabad</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section py-5">
+    <div class="container">
+      <div class="newsletter-inner text-center">
+        <p class="section-eyebrow">Stay Connected</p>
+        <h2>Join the Inner Circle</h2>
+        <p>Be the first to know about new arrivals, exclusive events & private sales.</p>
+        <div class="newsletter-form mt-4">
+          <input type="email" placeholder="Enter your email address"/>
+          <button>Subscribe</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="luxe-footer">
+    <div class="container">
+      <div class="row g-4 py-5">
+        <div class="col-lg-4">
+          <div class="footer-brand">LUXE</div>
+          <p class="footer-tagline">Where luxury meets <em>intention</em>.</p>
+          <div class="footer-social mt-3">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-6">
+          <h6 class="footer-heading">Shop</h6>
+          <ul class="footer-links">
+            <li><a href="products.html">New Arrivals</a></li>
+            <li><a href="products.html">Apparel</a></li>
+            <li><a href="products.html">Accessories</a></li>
+            <li><a href="products.html">Footwear</a></li>
+            <li><a href="products.html">Sale</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-6">
+          <h6 class="footer-heading">Help</h6>
+          <ul class="footer-links">
+            <li><a href="#">Sizing Guide</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="footer-heading">Visit Us</h6>
+          <p class="footer-address">14 Fashion Avenue, DHA Phase 5<br/>Peshawar, KPK, Pakistan</p>
+          <p class="footer-address">+92 300 123 4567<br/>hello@luxe.pk</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 LUXE. All rights reserved.</p>
+        <p>Privacy Policy · Terms of Service</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
